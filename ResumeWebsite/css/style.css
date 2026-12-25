@@ -1,0 +1,30 @@
+:root{--main:#9d174d;--soft:#fbe3ec;--bg:#fff5f8;--text:#3d1524}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{position:sticky;top:0;display:flex;flex-wrap:wrap;justify-content:space-between;padding:14px 8%;background:var(--bg);border-bottom:1px solid var(--soft);color:var(--main)}
+nav a{padding:8px 14px;border-radius:8px;color:var(--text);text-decoration:none}
+nav a.on{background:var(--main);color:#fff}
+main{max-width:960px;margin:auto;padding:30px 20px}
+footer{text-align:center;padding:20px;border-top:1px solid var(--soft);font-size:13px}
+.two,.four{display:grid;gap:16px;grid-template-columns:1fr 1fr;margin-bottom:16px}
+.four{grid-template-columns:repeat(4,1fr);text-align:center}
+.card{display:block;background:#fff;border:1px solid var(--soft);border-radius:12px;padding:18px;margin-bottom:12px;color:inherit;text-decoration:none;box-shadow:0 4px 14px #9d174d14}
+.hero{align-items:center}
+h1 span,.accent,a{color:var(--main)}
+h1{margin:0;font-size:40px}
+.photo{width:260px;height:300px;object-fit:cover;border-radius:50%;border:8px solid var(--soft);justify-self:center}
+.btn{display:inline-block;background:var(--main);color:#fff;border:2px solid var(--main);border-radius:8px;padding:9px 20px;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--main)}
+.fade{opacity:0;transition:opacity .6s}.fade.show{opacity:1}
+.bar{height:8px;background:var(--soft);border-radius:4px}
+.bar i{display:block;height:100%;width:0;background:var(--main);border-radius:4px;transition:width 1s}
+em{float:right;font-style:normal}
+.filter,.tag{border:1px solid var(--soft);background:#fff;border-radius:20px;padding:5px 16px;cursor:pointer}
+.filter.on{background:var(--main);color:#fff}.tag{background:var(--soft);cursor:default;display:inline-block;margin:4px}
+table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:16px}
+th,td{border:1px solid var(--soft);padding:10px;text-align:left}th{background:var(--soft);color:var(--main)}
+label{display:block;margin-top:10px}
+input,textarea{width:100%;padding:10px;border:1px solid var(--soft);border-radius:8px;background:var(--bg)}
+.bad{border-color:red}.err{color:red;display:block;font-size:13px;min-height:18px}.ok{color:green}
+#menu{display:none}
+@media(max-width:760px){.two,.four{grid-template-columns:1fr}#menu{display:block}nav{display:none;width:100%}nav a{display:block}}

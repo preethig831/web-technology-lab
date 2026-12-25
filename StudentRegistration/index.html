@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="card">
+<h1>Student Registration</h1>
+<small>Fields marked <b>*</b> are required.</small>
+<form action="process.php" method="post" novalidate>
+<label for="name">Student Name <b>*</b></label><input id="name" name="name"><span class="err"></span>
+<label for="email">Email ID <b>*</b></label><input id="email" name="email" type="email"><span class="err"></span>
+<label for="mobile">Mobile Number <b>*</b></label><input id="mobile" name="mobile" maxlength="10"><span class="err"></span>
+<label>Gender <b>*</b></label>
+<div><input type="radio" name="gender" value="Female"> Female <input type="radio" name="gender" value="Male"> Male <input type="radio" name="gender" value="Other"> Other</div><span class="err"></span>
+<label for="dob">Date of Birth <b>*</b></label><input id="dob" name="dob" type="date"><span class="err"></span>
+<label for="course">Course <b>*</b></label>
+<select id="course" name="course"><option value="">Select course</option><option>B.E. Computer Science and Engineering</option><option>B.E. Information Science and Engineering</option><option>B.E. Electronics and Communication Engineering</option></select><span class="err"></span>
+<label for="address">Address <b>*</b></label><textarea id="address" name="address" rows="3" maxlength="250"></textarea><small id="count">0/250</small><span class="err"></span>
+<button type="submit">Submit</button> <button type="reset" class="alt">Reset</button>
+</form>
+</div>
+<script src="js/jquery.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
